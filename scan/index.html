@@ -65,9 +65,9 @@ header select{font-size:16px;padding:4px 8px;border-radius:6px;border:1px solid 
 .lanepick{display:none;margin:10px 12px;padding:14px 12px;border-radius:12px;background:#fff;color:#111;text-align:center}
 .lanepick.show{display:block}
 .lp-t{font-size:18px;font-weight:800;margin-bottom:10px}
-.lp-b{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.lp-b{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}   /* 11/22 清香さん: 6レーン＋例外。1〜4／5・6・例外（例外は2マス）の2段 */
 .lp-b button{font-size:26px;font-weight:800;padding:14px 0;border-radius:10px;border:2px solid #111;background:#fff;color:#111}
-.lp-b button.ex{font-size:16px}
+.lp-b button.ex{font-size:18px;grid-column:span 2}
 .lp-b button.cur{background:#111;color:#fff}
 .lp-n{font-size:12px;color:#555;margin-top:8px}
 .lp-n.warn{color:#c8322b;font-weight:700}
@@ -94,12 +94,12 @@ body.practice .ptools{display:block;margin:0 12px 24px;padding:12px;border:1px d
 <div class="pbar">練習用<small>本番の受付には使えません<span id="pclose"></span></small></div>
 <header>
   <div><span id="ttl">受付 読み取り</span> <span id="dev" style="color:#777;font-size:12px"></span></div>
-  <select id="lane" hidden><option>1</option><option>2</option><option>3</option><option>4</option><option>例外</option></select>
+  <select id="lane" hidden><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>例外</option></select>
 </header>
 <div class="lanebar none" id="laneBar"><span>このスマホのレーン</span><b id="laneBig">未選択</b><button id="laneChange" type="button" style="display:none">変更</button></div>
 <div class="lanepick show" id="lanePick">
   <div class="lp-t">このスマホのレーンを選んでください</div>
-  <div class="lp-b"><button type="button" data-lane="1">1</button><button type="button" data-lane="2">2</button><button type="button" data-lane="3">3</button><button type="button" data-lane="4">4</button><button type="button" data-lane="例外" class="ex">例外</button></div>
+  <div class="lp-b"><button type="button" data-lane="1">1</button><button type="button" data-lane="2">2</button><button type="button" data-lane="3">3</button><button type="button" data-lane="4">4</button><button type="button" data-lane="5">5</button><button type="button" data-lane="6">6</button><button type="button" data-lane="例外" class="ex">例外</button></div>
   <div class="lp-n" id="laneNote"></div>
 </div>
 <div class="res" id="res"><div><div id="resBody"></div><button type="button" id="resClose">閉じる</button><div class="res-n" id="resNote"></div></div></div>
